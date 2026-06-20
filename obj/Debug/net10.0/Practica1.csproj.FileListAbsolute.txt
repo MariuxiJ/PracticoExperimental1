@@ -1,0 +1,15 @@
+C:\Users\PC-PR\Desktop\Practicas\Practica1\bin\Debug\net10.0\Practica1.exe
+C:\Users\PC-PR\Desktop\Practicas\Practica1\bin\Debug\net10.0\Practica1.deps.json
+C:\Users\PC-PR\Desktop\Practicas\Practica1\bin\Debug\net10.0\Practica1.runtimeconfig.json
+C:\Users\PC-PR\Desktop\Practicas\Practica1\bin\Debug\net10.0\Practica1.dll
+C:\Users\PC-PR\Desktop\Practicas\Practica1\bin\Debug\net10.0\Practica1.pdb
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\Practica1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\Practica1.AssemblyInfoInputs.cache
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\Practica1.AssemblyInfo.cs
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\Practica1.csproj.CoreCompileInputs.cache
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\Practica1.sourcelink.json
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\Practica1.dll
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\refint\Practica1.dll
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\Practica1.pdb
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\Practica1.genruntimeconfig.cache
+C:\Users\PC-PR\Desktop\Practicas\Practica1\obj\Debug\net10.0\ref\Practica1.dll
